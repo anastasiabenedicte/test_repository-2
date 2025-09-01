@@ -4,18 +4,26 @@ import Button from '../components/Button.astro';
 import Link from '../components/Link.astro';
 ---
 <MainLayout title="Titel">
-	<section class="">
-		<div>
-		 	<h2>We prove the best seo and digital marketing on demand</h2>
-		  	<p>
-			All our content marketing service packages include a custom content
-			strategy All our content marketing service packages include a custom
-			content strategy.
-		  	</p>
-			<Button href="#">Get started</Button>
-		</div>
-		<div>
-			<img src="hike.svg" alt="Hiker illustration" />
-		</div>
-	  </section>
+  <section class="bg-stone-100 dark:bg-stone-900">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+      
+      <div class="space-y-6">
+        <h2 class="text-3xl font-semibold text-stone-900 dark:text-stone-100">
+          We prove the best SEO and digital marketing on demand
+        </h2>
+        <p class="text-stone-600 dark:text-stone-300">
+          All our content marketing service packages include a custom content
+          strategy. All our content marketing service packages include a custom
+          content strategy.
+        </p>
+        <Button href="#">Get started</Button>
+      </div>
+
+
+      <div class="flex justify-center md:justify-end">
+        <img src="hike.svg" alt="Hiker illustration" class="max-h-80" />
+      </div>
+
+    </div>
+  </section>
 </MainLayout>
